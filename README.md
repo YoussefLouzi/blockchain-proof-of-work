@@ -32,7 +32,6 @@ Blockchain/
 ├── block.py          # Classe Block
 ├── blockchain.py     # Classe Blockchain
 ├── main.py           # Programme de démonstration
-├── rapport_blockchain.tex  # Rapport LaTeX
 └── README.md
 ```
 
